@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Form Pesanan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Form Data Pelanggan</h1>
+
+<form onsubmit="simpanData(event)">
+
+<label>Nama</label>
+<input type="text" id="nama" required>
+
+<label>Email</label>
+<input type="email" id="email" required>
+
+<label>Minat Produk</label>
+
+<select id="minat">
+<option>Stroller</option>
+<option>Baju Bayi</option>
+<option>Mainan</option>
+<option>Botol Susu</option>
+</select>
+
+<button type="submit">
+Kirim
+</button>
+
+</form>
+
+<div id="hasil"></div>
+
+<br>
+<a href="./index.html">Kembali ke Home</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>

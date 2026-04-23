@@ -1,0 +1,59 @@
+body{
+font-family:Arial;
+background:#fffaf7;
+text-align:center;
+margin:0;
+}
+
+header{
+background:#ffc0cb;
+padding:30px;
+}
+
+nav a{
+text-decoration:none;
+background:white;
+padding:10px 20px;
+margin:10px;
+border-radius:20px;
+color:#ff1493;
+font-weight:bold;
+}
+
+.container{
+padding:30px;
+}
+
+table{
+margin:auto;
+border-collapse:collapse;
+width:70%;
+}
+
+table,th,td{
+border:1px solid gray;
+padding:15px;
+}
+
+form{
+width:400px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+input,select{
+width:90%;
+padding:10px;
+margin:10px;
+}
+
+button{
+background:#ff69b4;
+color:white;
+padding:12px 25px;
+border:none;
+border-radius:20px;
+}
